@@ -1,29 +1,42 @@
-## 👋 About Me
+# 📊 Student Performance Data Analysis
 
-Hi! I'm **Shirshaa Mukhopadhyay**, a BBA General student at **Bhawanipur Global Campus, Kolkata (2026–2030)**.
+## 📌 Project Overview
+This project focuses on analyzing student performance using Python. It explores the relationship between students' study hours, attendance, assignment scores, grades, hostel status, and final marks.
 
-I'm a beginner in the world of technology, business, and programming. I'm currently exploring Python, business management, economics, and data analysis while developing my technical and professional skills.
+The project uses data cleaning, statistical methods, and data visualization to understand different aspects of student academic performance.
 
-### 🎓 Education
-- **College:** Bhawanipur Global Campus, Kolkata
-- **Degree:** Bachelor of Business Administration (BBA General)
-- **Duration:** 2026–2030
+## 🛠️ Technologies Used
+- Python
+- NumPy
+- Pandas
+- Matplotlib
+- Seaborn
+- Jupyter Notebook
 
-### 🌱 Currently Learning
-- Python Programming
-- Business Management
-- Financial Accounting
-- Economics
-- Data Analysis
+## 🔍 Project Activities
+- Imported and explored the student dataset.
+- Identified and handled missing values.
+- Used median values to fill missing numerical data.
+- Handled missing categorical values.
+- Checked for duplicate records.
+- Analyzed study hours according to exam months.
+- Visualized assignment scores by grades.
+- Compared median final marks based on hostel status.
+- Studied the distribution of student attendance.
 
-### 🎯 My Goals
-- Improve my programming skills.
-- Explore the connection between business and technology.
-- Work on practical projects.
-- Continuously learn and grow.
+## 📈 Visualizations
+1. Total Study Hours Per Week by Exam Month.
+2. Assignment Score by Grade.
+3. Median Final Marks by Hostel Status.
+4. Distribution of Attendance Percentage.
 
-### 📫 Connect With Me
-- **Email:** mukhopadhyayshirshaa@gmail.com
+## 🎯 Project Objective
+The main objective is to practice Python-based data analysis and visualization while understanding student academic data through meaningful statistical observations.
+
+## 👩‍💻 Author
+**Shirshaa Mukhopadhyay**
+
+BBA General Student | Beginner Python Learner
 
 ---
-⭐ *Learning something new every day and building my journey one step at a time.*
+⭐ *Learning, analyzing, and improving through practical projects.*
